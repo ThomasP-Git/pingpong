@@ -14,7 +14,7 @@ Jeu de ping-pong en 2D fait avec **Unity** et **C#**.
 | Touche | Action |
 |---|---|
 | Flèches haut / bas | Monter / descendre la barre |
-
+| Z / S | Monter / descendre la barre |
 ## Ce que j'ai codé
 | Script | Rôle |
 |---|---|
